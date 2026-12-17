@@ -126,7 +126,8 @@ dkms.conf
 !/tests/test_*.at
 
 # built binaries
-/cli/procinfo
+/client/koblet-client
+/server/koblet-server
 
 # compilation database
 /compile_commands.json

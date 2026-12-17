@@ -34,7 +34,8 @@ $(srcdir)/package.m4: $(top_srcdir)/configure.ac
 $(TESTSUITE): $(TESTSOURCES) $(srcdir)/package.m4
 	$(AM_V_GEN) $(AUTOTEST) -I '$(srcdir)' -o $@.tmp $@.at; mv $@.tmp $@
 
-AM_CPPFLAGS = -I$(top_srcdir)/include -I$(top_srcdir)/lib
-LDADD = $(top_builddir)/lib/libprocinfo.la
+AM_CFLAGS = -Wall -Wextra -Werror
+AM_CPPFLAGS = -I$(top_srcdir)/include
+LDADD = $(top_builddir)/lib/libkoblet.la
 
-check_PROGRAMS = test_buffer
+check_PROGRAMS = test_version

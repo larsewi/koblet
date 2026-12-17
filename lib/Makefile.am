@@ -1,10 +1,8 @@
-AM_CFLAGS = -Wall -Wextra -Werror
+AM_CXXFLAGS = -std=c++23 -Wall -Wextra -Werror
 AM_CPPFLAGS = -I$(top_srcdir)/include
 
-lib_LTLIBRARIES = libprocinfo.la
+lib_LTLIBRARIES = libkoblet.la
 
-include_HEADERS = $(top_srcdir)/include/procinfo.h
+include_HEADERS = $(top_srcdir)/include/koblet.h
 
-libprocinfo_la_SOURCES = procinfo.c \
-    buffer.c buffer.h \
-    utils.c utils.h
+libkoblet_la_SOURCES = koblet.cpp
