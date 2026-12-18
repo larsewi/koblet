@@ -22,6 +22,7 @@ AC_CHECK_PROGS([CLANG_FORMAT], [clang-format], [clang-format])
 LT_INIT
 
 # Checks for libraries.
+PKG_CHECK_MODULES([OPENSSL], [openssl])
 
 # Checks for header files.
 
