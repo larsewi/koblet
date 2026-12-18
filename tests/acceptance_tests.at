@@ -1,7 +1,8 @@
 AT_BANNER([Acceptance tests])
 
 AT_SETUP([koblet-client])
-AT_CHECK([koblet-client], , [Client: AT_PACKAGE_STRING])
+AT_CHECK([koblet-client], , [Client: AT_PACKAGE_STRING
+])
 AT_CLEANUP
 
 AT_SETUP([koblet-server])

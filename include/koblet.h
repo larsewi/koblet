@@ -5,7 +5,17 @@
 extern "C" {
 #endif
 
+typedef struct KobletContext KobletContext;
+
 const char *KobletVersion(void);
+
+/**
+ * @brief Creates a new client context.
+ * @return The new context, or NULL on error.
+ */
+KobletContext *KobletCreateClientContext(void);
+
+void KobletDestroyContext(KobletContext *context);
 
 #ifdef __cplusplus
 }

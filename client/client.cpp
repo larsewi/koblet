@@ -2,7 +2,13 @@
 #include <print>
 
 int main(void) {
-    std::print("Client: {0}", KobletVersion());
+    std::println("Client: {0}", KobletVersion());
 
+    KobletContext *const context = KobletCreateClientContext();
+    if (context == nullptr) {
+        return 1;
+    }
+
+    KobletDestroyContext(context);
     return 0;
 }
