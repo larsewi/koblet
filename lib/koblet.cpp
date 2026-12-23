@@ -19,7 +19,7 @@ const char *KobletVersion(void) { return PACKAGE_STRING; }
 KobletContext *KobletCreateClientContext(void) {
     // Exceptions must not escape into C callers.
     try {
-        auto context = ssl::Context::Create();
+        auto context{ssl::Context::Create()};
         if (!context) {
             std::cout << context.error() << '\n';
             return nullptr;

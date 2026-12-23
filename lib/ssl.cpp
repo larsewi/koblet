@@ -7,8 +7,8 @@
 namespace koblet::ssl {
 
 std::expected<Context, std::string> Context::Create() {
-    const SSL_METHOD *const meth = TLS_client_method();
-    SSL_CTX *const ctx = SSL_CTX_new(meth);
+    const SSL_METHOD *const meth{TLS_client_method()};
+    SSL_CTX *const ctx{SSL_CTX_new(meth)};
     if (ctx == nullptr) {
         return std::unexpected("Failed to create SSL context");
     }
