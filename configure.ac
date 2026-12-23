@@ -1,7 +1,7 @@
 #                                               -*- Autoconf -*-
 # Process this file with autoconf to produce a configure script.
 
-AC_PREREQ([2.72])
+AC_PREREQ([2.71])
 AC_INIT([koblet], [0.1.0], [https://github.com/larsewi/koblet/issues], [koblet], [https://github.com/larsewi/koblet])
 AC_CONFIG_SRCDIR([lib/koblet.cpp])
 AC_CONFIG_HEADERS([config.h])
