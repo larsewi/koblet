@@ -1,14 +1,15 @@
 #include <koblet.h>
 #include <print>
+#include <cstdlib>
 
 int main(void) {
     std::println("Client: {0}", KobletVersion());
 
     KobletContext *const context{KobletCreateClientContext()};
     if (context == nullptr) {
-        return 1;
+        return EXIT_FAILURE;
     }
 
     KobletDestroyContext(context);
-    return 0;
+    return EXIT_SUCCESS;
 }

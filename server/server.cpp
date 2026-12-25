@@ -1,8 +1,9 @@
 #include <koblet.h>
 #include <print>
+#include <cstdlib>
 
 int main(void) {
     std::print("Server: {0}", KobletVersion());
 
-    return 0;
+    return EXIT_SUCCESS;
 }
